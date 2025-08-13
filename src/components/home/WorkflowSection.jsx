@@ -9,27 +9,27 @@ export default function WorkflowSection({ delay = 0 }) {
           <Star size={16} className="card-icon" />
           <p>My Process</p>
         </div>
-        <h3>Work Process - Workflow Highlights</h3>
+        <h3>Workflow Highlights</h3>
       </div>
-      <div className="workflow">
-        <div className="workflow-step">
-          <div className="workflow-icon"><Target size={20} /></div>
+      <div className="tech-grid social-links-grid">
+        <div className="tech-item social-item">
+          <span className="social-icon"><Target size={16} /></span>
           <span>Goals & Objectives</span>
         </div>
-        <div className="workflow-step">
-          <div className="workflow-icon"><FileText size={20} /></div>
+        <div className="tech-item social-item">
+          <span className="social-icon"><FileText size={16} /></span>
           <span>Research</span>
         </div>
-        <div className="workflow-step">
-          <div className="workflow-icon"><Ruler size={20} /></div>
+        <div className="tech-item social-item">
+          <span className="social-icon"><Ruler size={16} /></span>
           <span>Wireframe</span>
         </div>
-        <div className="workflow-step">
-          <div className="workflow-icon"><Settings size={20} /></div>
+        <div className="tech-item social-item">
+          <span className="social-icon"><Settings size={16} /></span>
           <span>Prototyping</span>
         </div>
-        <div className="workflow-step">
-          <div className="workflow-icon"><Sparkles size={20} /></div>
+        <div className="tech-item social-item">
+          <span className="social-icon"><Sparkles size={16} /></span>
           <span>Finalize Design</span>
         </div>
       </div>

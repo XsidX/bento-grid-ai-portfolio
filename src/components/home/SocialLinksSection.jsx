@@ -9,20 +9,20 @@ export default function SocialLinksSection({ delay = 0 }) {
           <Star size={16} className="card-icon" />
           <p>Connect With Me</p>
         </div>
-        <h3>Follow Me - Online Presence</h3>
+        <h3>Online Presence</h3>
       </div>
-      <div className="social-links">
-        <div className="social-item">
+      <div className="tech-grid social-links-grid">
+        <div className="tech-item social-item">
           <span className="social-icon"><Twitter size={16} /></span>
-          <span>@praha37v</span>
+          <span>@yourusername</span>
         </div>
-        <div className="social-item">
+        <div className="tech-item social-item">
           <span className="social-icon"><Instagram size={16} /></span>
-          <span>@praha37v</span>
+          <span>@yourusername</span>
         </div>
-        <div className="social-item">
+        <div className="tech-item social-item">
           <span className="social-icon"><Linkedin size={16} /></span>
-          <span>@praha37v</span>
+          <span>@yourusername</span>
         </div>
       </div>
     </Section>
