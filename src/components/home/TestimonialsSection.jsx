@@ -1,12 +1,12 @@
-import { Section } from "./Section.jsx"
+import { Section } from "../shared/Section"
 import { useEffect, useState, useRef } from "react"
 import { motion } from "motion/react"
 import { Star } from "lucide-react"
-import bradAvatar from "assets/avatars/brad.jpg"
-import pamAvatar from "assets/avatars/pam.jpg"
-import eduAvatar from "assets/avatars/edu.jpg"
-import "styles/testimonials.css"
-import "styles/cards.css"
+import bradAvatar from "../../assets/avatars/brad.jpg"
+import pamAvatar from "../../assets/avatars/pam.jpg"
+import eduAvatar from "../../assets/avatars/edu.jpg"
+import "../../styles/testimonials.css"
+import "../../styles/cards.css"
 
 export default function TestimonialsSection({ delay = 0 }) {
   const [currentIndex, setCurrentIndex] = useState(0)

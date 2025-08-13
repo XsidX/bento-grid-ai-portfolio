@@ -1,5 +1,5 @@
 import { Brain, Send } from "lucide-react"
-import { Section } from "./Section.jsx"
+import { Section } from "../shared/Section"
 import "../../styles/askai.css"
 import "../../styles/cards.css"
 

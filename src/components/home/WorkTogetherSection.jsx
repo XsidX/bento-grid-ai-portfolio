@@ -1,5 +1,5 @@
 import { Crown, Mail, Calendar} from "lucide-react"
-import { Section } from "./Section.jsx"
+import { Section } from "../shared/Section"
 import "../../styles/work-together.css"
 
 export default function WorkTogetherSection({ delay = 0 }) {

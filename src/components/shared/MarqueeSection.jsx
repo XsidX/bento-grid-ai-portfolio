@@ -1,7 +1,7 @@
 import { Code2 } from "lucide-react"
-import { Section } from "components/home/Section.jsx"
-import "styles/tech-stack.css"
-import "styles/cards.css"
+import { Section } from "./Section"
+import "../../styles/tech-stack.css"
+import "../../styles/cards.css"
 
 export default function MarqueeSection({ 
   items = [], 

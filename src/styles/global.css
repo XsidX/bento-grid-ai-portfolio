@@ -45,20 +45,11 @@
 }
 
 body {
-  margin: 16px;
   color: var(--text-1);
   font-size: var(--fs-reg);
   background: var(--bg);
   font-family: "Montserrat", system-ui, -apple-system, sans-serif;
   line-height: 1.3;
-}
-
-@media (min-width: 768px) {
-  body {
-    margin: 24px 0px;
-    overflow: hidden;
-    height: calc(var(--vh, 1vh) * 100);
-  }
 }
 
 /* ===== TYPOGRAPHY ===== */

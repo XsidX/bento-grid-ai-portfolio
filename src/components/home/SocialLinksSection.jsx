@@ -1,5 +1,5 @@
 import { Star, Twitter, Instagram, Linkedin } from "lucide-react"
-import { Section } from "./Section.jsx"
+import { Section } from "../shared/Section.jsx"
 import "../../styles/social-links.css"
 import "../../styles/cards.css"
 

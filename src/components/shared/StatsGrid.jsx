@@ -1,5 +1,5 @@
-import { Section } from "components/home/Section.jsx"
-import "styles/stats.css"
+import { Section } from "./Section"
+import "../../styles/stats.css"
 
 export default function StatsGrid({ 
   stats = [], 

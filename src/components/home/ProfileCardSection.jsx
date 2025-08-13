@@ -1,9 +1,9 @@
 import { User, Download, MapPin, Globe, GraduationCap, Clock, Building2, Heart, Send, MessageSquare } from "lucide-react"
-import { Section } from "./Section.jsx"
-import meImage from "assets/avatars/me.jpg"
-import whatsappIcon from "assets/whatsapp.svg"
+import { Section } from "../shared/Section"
+import meImage from "../../assets/avatars/me.jpg"
+import whatsappIcon from "../../assets/whatsapp.svg"
 import { useState, useEffect } from "react"
-import "styles/profile-card.css"
+import "../../styles/profile-card.css"
 
 function TypingAnimation() {
   const [text, setText] = useState("")

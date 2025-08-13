@@ -1,5 +1,5 @@
 import { NavLink } from "react-router-dom"
-import "styles/layout.css"
+import "../../styles/layout.css"
 
 export default function HomeNav() {
   return (

@@ -1,15 +1,16 @@
 /* ===== LAYOUT CONTAINER ===== */
 .container {
-  max-width: 1300px;
+  max-width: 1400px;
   display: grid;
   margin: 0 auto;
-  padding: 0 16px;
+  padding: 16px;
 }
 
 @media (min-width: 768px) {
   .container {
-    height: calc((var(--vh, 1vh) * 100) - 48px);
-    gap: clamp(8px, 1vh, 16px);
+    height: calc(100vh - 16px);
+    overflow: hidden;
+    gap: 4px;
   }
 }
 
@@ -19,12 +20,8 @@
   gap: 16px;
   justify-content: space-between;
   align-items: center;
-}
-
-@media (min-width: 768px) {
-  .nav {
-    margin: 20px 0;
-  }
+  margin-bottom: 16px;
+  padding: 0;
 }
 
 .nav a {
@@ -60,6 +57,7 @@
     'featuredStacks featuredStacks featuredStacks featuredStacks askai askai askai askai askai social social social work work work work';
   grid-template-rows: repeat(6, minmax(0, 1fr));
   grid-template-columns: repeat(16, 1fr);
+  height: calc(100vh - 90px);
 }
 
 .chat .bento-grid {
@@ -70,13 +68,14 @@
     'featuredStacks chat chat whyChooseMe';
   grid-template-rows: repeat(3, minmax(0, 1fr));
   grid-template-columns: repeat(4, 1fr);
+  height: calc(100vh - 90px);
 }
 
 @media (min-width: 768px) {
   .bento-grid {
     height: 100%;
     overflow: hidden;
-    gap: clamp(16px, 2vh, 24px);
+    gap: 16px;
   }
 }
 
@@ -114,7 +113,7 @@
   color: var(--bento-card-foreground);
   background-color: var(--bento-card-surface);
   padding: 12px;
-  border-radius: 21px;
+  border-radius: 20px;
   border: 1px solid var(--border);
   box-shadow: 0 1px 0 var(--shadow-inset) inset, 0 10px 30px var(--shadow-popover);
   display: grid;

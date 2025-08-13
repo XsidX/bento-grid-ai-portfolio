@@ -1,11 +1,14 @@
 import { Link } from "react-router-dom"
 import { FolderOpen } from "lucide-react"
-import { Section } from "./Section.jsx"
-import aiPortfolio from "assets/projects/ai-portfolio.png"
-import windowWeather from "assets/projects/window-weather.png"
-import myPortfolio from "assets/projects/my-portfolio.png"
-import "styles/projects.css"
-import "styles/cards.css"
+import { Section } from "../shared/Section.jsx"
+import aiPortfolio from "../../assets/projects/ai-portfolio.png"
+import windowWeather from "../../assets/projects/window-weather.png"
+import myPortfolio from "../../assets/projects/my-portfolio.png"
+import { motion } from "motion/react"
+import "../../styles/projects.css"
+import "../../styles/cards.css"
+
+const MotionDiv = motion.div
 
 export default function ProjectsPreviewSection({ delay = 0 }) {
   const projects = [
@@ -38,7 +41,7 @@ export default function ProjectsPreviewSection({ delay = 0 }) {
           }}
         >
           {[...projects, ...projects, ...projects, ...projects, ...projects, ...projects].map((project, index) => (
-            <motion.div
+            <MotionDiv
               key={`${project.id}-${index}`}
               className="project-thumbnail"
               whileHover={{ scale: 1.05 }}
@@ -49,7 +52,7 @@ export default function ProjectsPreviewSection({ delay = 0 }) {
                 alt={project.title}
                 className="project-image"
               />
-            </motion.div>
+            </MotionDiv>
           ))}
         </motion.div>
       </div>

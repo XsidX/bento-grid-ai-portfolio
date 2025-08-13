@@ -1,14 +1,15 @@
-import HomeNav from "components/home/HomeNav.jsx"
-import StatsGrid from "components/shared/StatsGrid.jsx"
+import HomeNav from "../home/HomeNav.jsx"
+import StatsGrid from "../shared/StatsGrid.jsx"
 
-import GoToHomeSection from "components/shared/GoToHome.jsx"
-import "styles/layout.css"
-import IconGridSection from "components/shared/IconGridSection.jsx"
+import GoToHomeSection from "../shared/GoToHome.jsx"
+import "../../styles/layout.css"
+import IconGridSection from "../shared/IconGridSection.jsx"
 import { Sparkle, CircleDot, Code2 } from "lucide-react"
-import { hardcoreSkills } from "data/hardcoreSkills.js"
-import { techStack } from "data/allSkills.js"
-import MarqueeSection from "components/shared/MarqueeSection.jsx"
-import { whyChooseMe } from "data/whyChooseMe.js"
+import { hardcoreSkills } from "../../data/hardcoreSkills.js"
+import { techStack } from "../../data/allSkills.js"
+import MarqueeSection from "../shared/MarqueeSection.jsx"
+import { whyChooseMe } from "../../data/whyChooseMe.js"
+import { Section } from "../shared/Section"
 
 export default function ChatPage() {
   // Custom stats for chat page
@@ -37,7 +38,7 @@ export default function ChatPage() {
           icon={<Code2 size={16} className="card-icon" />}
           delay={0.05} 
         />
-        <div className="chat">chat section entire middle column</div>
+        <Section className="chat" delay={0.25}>chat section entire middle column</Section>
         <IconGridSection
           items={hardcoreSkills}
           title="Hardcore Skills"

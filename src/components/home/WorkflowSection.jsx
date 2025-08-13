@@ -1,5 +1,5 @@
 import { Star, Target, FileText, Ruler, Settings, Sparkles } from "lucide-react"
-import { Section } from "./Section.jsx"
+import { Section } from "../shared/Section"
 import "../../styles/workflow.css"
 import "../../styles/cards.css"
 
