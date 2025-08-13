@@ -33,6 +33,18 @@
 
 .nav a {
   color: var(--text-2);
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: var(--text-1);
+}
+
+.nav div strong {
+  font-size: 1rem;
+  font-weight: 600;
 }
 
 .nav a[aria-current="page"] {

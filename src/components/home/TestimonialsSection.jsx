@@ -4,6 +4,7 @@ import { useEffect, useState, useRef } from "react"
 import { motion } from "motion/react"
 import bradAvatar from "../../assets/avatars/brad.jpg"
 import pamAvatar from "../../assets/avatars/pam.jpg"
+import eduAvatar from "../../assets/avatars/edu.jpg"
 
 export default function TestimonialsSection({ delay = 0 }) {
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -13,26 +14,26 @@ export default function TestimonialsSection({ delay = 0 }) {
   const testimonials = [
     {
       name: "Brad Wilson",
-      location: "New York City, USA. 11, Feb 2024",
-      quote: "Pragadesh's design skills are unparalleled. He transformed my vague ideas into a stunning website that perfectly represents my brand.",
+      location: "Nairobi, Kenya. 11, Feb 2024",
+      quote: "Sid's software development skills are exceptional. He built a complex AI-powered application that exceeded our expectations and delivered it ahead of schedule.",
       avatar: bradAvatar
     },
     {
       name: "Pam Rodriguez",
-      location: "London, UK. 21, Jan 2024",
-      quote: "Working with Pragadesh was a breeze. His attention to detail and creative solutions exceeded all expectations.",
+      location: "Mombasa, Kenya. 21, Jan 2024",
+      quote: "Working with Sid on our design project was incredible. His creative vision and technical expertise brought our ideas to life in ways we never imagined.",
       avatar: pamAvatar
     },
     {
-      name: "Brad Wilson",
-      location: "San Francisco, USA. 15, Mar 2024",
-      quote: "Exceptional attention to detail and innovative solutions. Pragadesh delivered beyond expectations.",
-      avatar: bradAvatar
+      name: "Edu Mwangi",
+      location: "Kisumu, Kenya. 15, Mar 2024",
+      quote: "Sid's AI integration skills are game-changing. He helped our team implement machine learning solutions that revolutionized our workflow and productivity.",
+      avatar: eduAvatar
     },
     {
       name: "Pam Rodriguez",
-      location: "Toronto, Canada. 8, Apr 2024",
-      quote: "Professional, creative, and reliable. The best developer I've worked with.",
+      location: "Nakuru, Kenya. 8, Apr 2024",
+      quote: "Sid is an outstanding team player. His collaborative approach, clear communication, and problem-solving abilities make him invaluable to any project.",
       avatar: pamAvatar
     }
   ]
