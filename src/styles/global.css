@@ -19,6 +19,7 @@
   --surface-3: rgb(35, 35, 35);
   --text-1: rgb(250 250 250);
   --text-2: rgb(191 191 191);
+  --text-3: rgb(128 128 128);
   --border: rgb(20, 20, 20);
 
   /* Responsive font sizes */
@@ -100,6 +101,14 @@ h1 span, h2 span, h3 span {
   color: var(--text-1);
   background: var(--surface-2);
   font-size: 0.8rem;
+}
+
+.btn-full {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 18px 4px;
 }
 
 .btn:hover {

@@ -7,6 +7,19 @@
   width: 100%;
 }
 
+.card-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-2);
+  margin-bottom: 0;
+}
+
+.card-header p {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-3);
+}
+
 .card-semi-header {
   display: flex;
   align-items: center;

@@ -6,8 +6,6 @@ import aiPortfolio from "../../assets/projects/ai-portfolio.png"
 import windowWeather from "../../assets/projects/window-weather.png"
 import myPortfolio from "../../assets/projects/my-portfolio.png"
 
-const MotionDiv = motion.div
-
 export default function ProjectsPreviewSection({ delay = 0 }) {
   const projects = [
     { id: 1, image: aiPortfolio, title: "AI Portfolio" },
@@ -26,7 +24,7 @@ export default function ProjectsPreviewSection({ delay = 0 }) {
       </div>
       
       <div className="carousel-container">
-        <MotionDiv 
+        <motion.div 
           className="carousel-track"
           animate={{
             x: [0, -600],
@@ -39,7 +37,7 @@ export default function ProjectsPreviewSection({ delay = 0 }) {
           }}
         >
           {[...projects, ...projects, ...projects, ...projects, ...projects, ...projects].map((project, index) => (
-            <MotionDiv
+            <motion.div
               key={`${project.id}-${index}`}
               className="project-thumbnail"
               whileHover={{ scale: 1.05 }}
@@ -50,9 +48,9 @@ export default function ProjectsPreviewSection({ delay = 0 }) {
                 alt={project.title}
                 className="project-image"
               />
-            </MotionDiv>
+            </motion.div>
           ))}
-        </MotionDiv>
+        </motion.div>
       </div>
       
       <div className="view-works-container">
