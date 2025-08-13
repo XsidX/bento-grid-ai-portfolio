@@ -1,34 +1,37 @@
 import { Code2 } from "lucide-react"
-import { Section } from "./Section.jsx"
+import { Section } from "components/home/Section.jsx"
+import "styles/tech-stack.css"
+import "styles/cards.css"
 
-export default function TechStackSection({ delay = 0 }) {
-  const techStack = [
-    "React", "Next.js", "TypeScript", "Node.js", "Python", "MongoDB", 
-    "PostgreSQL", "AWS", "Docker", "Git", "Tailwind", "Framer Motion"
-  ]
-
+export default function MarqueeSection({ 
+  items = [], 
+  title = "Tech Stack", 
+  subtitle = "Technologies",
+  icon = <Code2 size={16} className="card-icon" />,
+  delay = 0 
+}) {
   return (
     <Section delay={delay}>
       <div className="card-header">
         <div className="card-semi-header">
-          <Code2 size={16} className="card-icon" />
-          <p>Technologies</p>
+          {icon}
+          <p>{subtitle}</p>
         </div>
-        <h3>Tech Arsenal</h3>
+        <h3>{title}</h3>
       </div>
       
       <div className="marquee-container">
         {/* Top row - moving right */}
         <div className="marquee marquee-top">
           <div className="marquee-content">
-            {techStack.map((tech, index) => (
+            {items.map((item, index) => (
               <span key={`top-${index}`} className="tech-tag">
-                {tech}
+                {item}
               </span>
             ))}
-            {techStack.map((tech, index) => (
+            {items.map((item, index) => (
               <span key={`top-duplicate-${index}`} className="tech-tag">
-                {tech}
+                {item}
               </span>
             ))}
           </div>
@@ -37,14 +40,14 @@ export default function TechStackSection({ delay = 0 }) {
         {/* Bottom row - moving left */}
         <div className="marquee marquee-bottom">
           <div className="marquee-content reverse">
-            {techStack.map((tech, index) => (
+            {items.map((item, index) => (
               <span key={`bottom-${index}`} className="tech-tag">
-                {tech}
+                {item}
               </span>
             ))}
-            {techStack.map((tech, index) => (
+            {items.map((item, index) => (
               <span key={`bottom-duplicate-${index}`} className="tech-tag">
-                {tech}
+                {item}
               </span>
             ))}
           </div>
@@ -53,5 +56,3 @@ export default function TechStackSection({ delay = 0 }) {
     </Section>
   )
 }
-
-

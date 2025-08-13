@@ -1,9 +1,16 @@
 /* ===== STATS GRID ===== */
-.stats-grid {
+.home .stats-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   width: 100%;
+}
+
+.chat .stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 12px;
 }
 
 .stat-card {
@@ -16,8 +23,8 @@
   border: 1px solid var(--border);
   border-radius: 16px;
   text-align: center;
-  min-width: 0;
   overflow: hidden;
+  width: 100%;
 }
 
 .stat-number {

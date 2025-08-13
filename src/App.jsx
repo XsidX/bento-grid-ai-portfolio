@@ -1,7 +1,7 @@
 import { Routes, Route } from "react-router-dom"
 import { useEffect } from "react"
-import HomePage from "./components/HomePage.jsx"
-import WorksPage from "./components/WorksPage.jsx"
+import HomePage from "./components/pages/HomePage.jsx"
+import ChatPage from "./components/pages/ChatPage.jsx"
 
 export default function App() {
   // Ensure 100vh calculations are correct on mobile by using JS-measured viewport height
@@ -23,7 +23,7 @@ export default function App() {
     <div className="app">
       <Routes>
         <Route path="/" element={<HomePage />} />
-        <Route path="/works" element={<WorksPage />} />
+        <Route path="/chat" element={<ChatPage />} />
       </Routes>
     </div>
   )

@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom"
 import { FolderOpen } from "lucide-react"
-import { motion } from "motion/react"
 import { Section } from "./Section.jsx"
-import aiPortfolio from "../../assets/projects/ai-portfolio.png"
-import windowWeather from "../../assets/projects/window-weather.png"
-import myPortfolio from "../../assets/projects/my-portfolio.png"
+import aiPortfolio from "assets/projects/ai-portfolio.png"
+import windowWeather from "assets/projects/window-weather.png"
+import myPortfolio from "assets/projects/my-portfolio.png"
+import "styles/projects.css"
+import "styles/cards.css"
 
 export default function ProjectsPreviewSection({ delay = 0 }) {
   const projects = [

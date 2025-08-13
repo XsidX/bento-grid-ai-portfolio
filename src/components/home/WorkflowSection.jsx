@@ -1,5 +1,7 @@
 import { Star, Target, FileText, Ruler, Settings, Sparkles } from "lucide-react"
 import { Section } from "./Section.jsx"
+import "../../styles/workflow.css"
+import "../../styles/cards.css"
 
 export default function WorkflowSection({ delay = 0 }) {
   return (
@@ -27,10 +29,6 @@ export default function WorkflowSection({ delay = 0 }) {
         <div className="tech-item social-item">
           <span className="social-icon"><Settings size={16} /></span>
           <span>Prototyping</span>
-        </div>
-        <div className="tech-item social-item">
-          <span className="social-icon"><Sparkles size={16} /></span>
-          <span>Finalize Design</span>
         </div>
       </div>
     </Section>

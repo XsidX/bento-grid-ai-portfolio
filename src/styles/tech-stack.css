@@ -6,6 +6,10 @@
   width: 100%;
 }
 
+.tech-grid.single-column {
+  grid-template-columns: 1fr;
+}
+
 .tech-item {
   display: flex;
   align-items: center;

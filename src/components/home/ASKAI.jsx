@@ -1,5 +1,7 @@
 import { Brain, Send } from "lucide-react"
 import { Section } from "./Section.jsx"
+import "../../styles/askai.css"
+import "../../styles/cards.css"
 
 export default function ASKAISection({ delay = 0 }) {
   return (

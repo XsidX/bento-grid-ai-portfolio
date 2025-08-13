@@ -1,10 +1,12 @@
-import { Linkedin } from "lucide-react"
 import { Section } from "./Section.jsx"
 import { useEffect, useState, useRef } from "react"
 import { motion } from "motion/react"
-import bradAvatar from "../../assets/avatars/brad.jpg"
-import pamAvatar from "../../assets/avatars/pam.jpg"
-import eduAvatar from "../../assets/avatars/edu.jpg"
+import { Star } from "lucide-react"
+import bradAvatar from "assets/avatars/brad.jpg"
+import pamAvatar from "assets/avatars/pam.jpg"
+import eduAvatar from "assets/avatars/edu.jpg"
+import "styles/testimonials.css"
+import "styles/cards.css"
 
 export default function TestimonialsSection({ delay = 0 }) {
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -62,7 +64,7 @@ export default function TestimonialsSection({ delay = 0 }) {
     <Section delay={delay}>
       <div className="card-header">
         <div className="card-semi-header">
-          <Linkedin size={16} className="card-icon" />
+          <Star size={16} className="card-icon" />
           <p>LinkedIn</p>
         </div>
         <h3>Peer Recommendations</h3>
