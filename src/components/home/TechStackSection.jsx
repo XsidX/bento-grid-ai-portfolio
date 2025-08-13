@@ -1,36 +1,53 @@
-import { Layers2 } from "lucide-react"
+import { Code2 } from "lucide-react"
 import { Section } from "./Section.jsx"
-import cssIcon from "../../assets/css.svg"
-import htmlIcon from "../../assets/html-5.svg"
-import jsIcon from "../../assets/js.svg"
-import reactIcon from "../../assets/react.svg"
 
 export default function TechStackSection({ delay = 0 }) {
+  const techStack = [
+    "React", "Next.js", "TypeScript", "Node.js", "Python", "MongoDB", 
+    "PostgreSQL", "AWS", "Docker", "Git", "Tailwind", "Framer Motion"
+  ]
+
   return (
     <Section delay={delay}>
       <div className="card-header">
         <div className="card-semi-header">
-          <Layers2 size={16} className="card-icon" />
-          <p>My Stacks</p>
+          <Code2 size={16} className="card-icon" />
+          <p>Technologies</p>
         </div>
         <h3>Tech Arsenal</h3>
       </div>
-      <div className="tech-grid">
-        <div className="tech-item">
-          <img src={htmlIcon} alt="HTML" className="tech-icon" />
-          <span>HTML</span>
+      
+      <div className="marquee-container">
+        {/* Top row - moving right */}
+        <div className="marquee marquee-top">
+          <div className="marquee-content">
+            {techStack.map((tech, index) => (
+              <span key={`top-${index}`} className="tech-tag">
+                {tech}
+              </span>
+            ))}
+            {techStack.map((tech, index) => (
+              <span key={`top-duplicate-${index}`} className="tech-tag">
+                {tech}
+              </span>
+            ))}
+          </div>
         </div>
-        <div className="tech-item">
-          <img src={cssIcon} alt="CSS" className="tech-icon" />
-          <span>CSS</span>
-        </div>
-        <div className="tech-item">
-          <img src={jsIcon} alt="JavaScript" className="tech-icon" />
-          <span>JavaScript</span>
-        </div>
-        <div className="tech-item">
-          <img src={reactIcon} alt="React" className="tech-icon" />
-          <span>React</span>
+        
+        {/* Bottom row - moving left */}
+        <div className="marquee marquee-bottom">
+          <div className="marquee-content reverse">
+            {techStack.map((tech, index) => (
+              <span key={`bottom-${index}`} className="tech-tag">
+                {tech}
+              </span>
+            ))}
+            {techStack.map((tech, index) => (
+              <span key={`bottom-duplicate-${index}`} className="tech-tag">
+                {tech}
+              </span>
+            ))}
+          </div>
         </div>
       </div>
     </Section>

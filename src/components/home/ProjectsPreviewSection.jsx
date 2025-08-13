@@ -1,8 +1,20 @@
 import { Link } from "react-router-dom"
-import { FolderOpen, User } from "lucide-react"
+import { FolderOpen } from "lucide-react"
+import { motion } from "motion/react"
 import { Section } from "./Section.jsx"
+import aiPortfolio from "../../assets/projects/ai-portfolio.png"
+import windowWeather from "../../assets/projects/window-weather.png"
+import myPortfolio from "../../assets/projects/my-portfolio.png"
+
+const MotionDiv = motion.div
 
 export default function ProjectsPreviewSection({ delay = 0 }) {
+  const projects = [
+    { id: 1, image: aiPortfolio, title: "AI Portfolio" },
+    { id: 2, image: windowWeather, title: "Weather App" },
+    { id: 3, image: myPortfolio, title: "My Portfolio" },
+  ]
+
   return (
     <Section delay={delay}>
       <div className="card-header">
@@ -10,14 +22,42 @@ export default function ProjectsPreviewSection({ delay = 0 }) {
           <FolderOpen size={16} className="card-icon" />
           <p>Recent Work</p>
         </div>
-        <h3>Projects - Works Gallery</h3>
+        <h3>Works Gallery</h3>
       </div>
-      <div className="project-thumbnails">
-        <div className="project-thumbnail"><User size={24} /></div>
-        <div className="project-thumbnail"><User size={24} /></div>
-        <div className="project-thumbnail"><User size={24} /></div>
+      
+      <div className="carousel-container">
+        <MotionDiv 
+          className="carousel-track"
+          animate={{
+            x: [0, -600],
+          }}
+          transition={{
+            duration: 40,
+            repeat: Infinity,
+            ease: "linear",
+            repeatType: "loop"
+          }}
+        >
+          {[...projects, ...projects, ...projects, ...projects, ...projects, ...projects].map((project, index) => (
+            <MotionDiv
+              key={`${project.id}-${index}`}
+              className="project-thumbnail"
+              whileHover={{ scale: 1.05 }}
+              transition={{ duration: 0.2 }}
+            >
+              <img 
+                src={project.image} 
+                alt={project.title}
+                className="project-image"
+              />
+            </MotionDiv>
+          ))}
+        </MotionDiv>
       </div>
-      <Link className="btn btn-primary" to="/works">View Works</Link>
+      
+      <div className="view-works-container">
+        <Link className="btn btn-primary" to="/works">View Works</Link>
+      </div>
     </Section>
   )
 }

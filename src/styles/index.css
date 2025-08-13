@@ -1,0 +1,23 @@
+/* ===== MAIN STYLES INDEX ===== */
+/* Import all component styles */
+
+/* Global styles */
+@import './global.css';
+
+/* Layout styles */
+@import './layout.css';
+
+/* Card component styles */
+@import './cards.css';
+
+/* Component-specific styles */
+@import './tech-stack.css';
+@import './stats.css';
+@import './testimonials.css';
+@import './workflow.css';
+@import './projects.css';
+@import './profile-card.css';
+@import './services.css';
+@import './clients.css';
+@import './social-links.css';
+@import './work-together.css';

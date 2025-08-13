@@ -1,0 +1,29 @@
+/* ===== WORK TOGETHER CARD ===== */
+.work-together-card {
+  text-align: center;
+}
+
+.work-together-card p {
+  color: var(--text-2);
+  margin-bottom: 24px;
+}
+
+.work-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.template-credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--text-2);
+}
+
+.credit-avatar {
+  font-size: 1rem;
+}

@@ -1,4 +1,4 @@
-import { Flag, Smile, Star } from "lucide-react"
+import { Flag, Code, Star, Zap } from "lucide-react"
 import { Section } from "./Section.jsx"
 
 export default function StatsSection({ delay = 0 }) {
@@ -6,19 +6,25 @@ export default function StatsSection({ delay = 0 }) {
     <Section delay={delay}>
       <div className="stats-grid">
         <div className="stat-card">
-          <div className="stat-number">56+</div>
-          <div className="stat-icon"><Flag size={16} /></div>
-          <div className="stat-label">Projects</div>
+          <div className="stat-number">4</div>
+          <div className="stat-content">
+            <div className="stat-icon"><Flag size={16} /></div>
+            <div className="stat-label">Projects Built</div>
+          </div>
         </div>
         <div className="stat-card">
-          <div className="stat-number">23+</div>
-          <div className="stat-icon"><Smile size={16} /></div>
-          <div className="stat-label">Happy Clients</div>
+          <div className="stat-number">15</div>
+          <div className="stat-content">
+            <div className="stat-icon"><Code size={16} /></div>
+            <div className="stat-label">Tech Stack</div>
+          </div>
         </div>
         <div className="stat-card">
-          <div className="stat-number">06+</div>
-          <div className="stat-icon"><Star size={16} /></div>
-          <div className="stat-label">Year Expertise</div>
+          <div className="stat-number">06</div>
+          <div className="stat-content">
+            <div className="stat-icon"><Star size={16} /></div>
+            <div className="stat-label">Yrs Exp</div>
+          </div>
         </div>
       </div>
     </Section>

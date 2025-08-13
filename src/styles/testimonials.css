@@ -1,0 +1,41 @@
+/* ===== TESTIMONIALS ===== */
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.testimonial {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.testimonial-avatar {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.testimonial-content {
+  flex: 1;
+}
+
+.testimonial-name {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.testimonial-location {
+  font-size: 0.8rem;
+  color: var(--text-2);
+  margin-bottom: 8px;
+}
+
+.testimonial-quote {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  font-style: italic;
+}
