@@ -13,12 +13,14 @@ import { featuredTechItems } from "../../data/featuredTechItems.js"
 import { techStack } from "../../data/allSkills.js"
 import { workflowItems } from "../../data/workflowItems.js"
 import { socialLinksItems } from "../../data/socialLinksItems.js"
+import MobileNav from "../shared/MobileNav.jsx"
 
 export default function HomePage() {
 
   return (
     <div className="container home">
       <HomeNav />
+      <MobileNav />
 
       <div className="bento-grid">
         <MarqueeSection 

@@ -9,7 +9,8 @@ import { hardcoreSkills } from "../../data/hardcoreSkills.js"
 import { techStack } from "../../data/allSkills.js"
 import MarqueeSection from "../shared/MarqueeSection.jsx"
 import { whyChooseMe } from "../../data/whyChooseMe.js"
-import { Section } from "../shared/Section"
+import MobileNav from "../shared/MobileNav.jsx"
+import ChatSection from "../chat/chat.jsx"
 
 export default function ChatPage() {
   // Custom stats for chat page
@@ -23,6 +24,7 @@ export default function ChatPage() {
   return (
     <div className="container chat">
       <HomeNav />
+      <MobileNav />
 
       <div className="bento-grid">
         <StatsGrid 
@@ -38,7 +40,7 @@ export default function ChatPage() {
           icon={<Code2 size={16} className="card-icon" />}
           delay={0.05} 
         />
-        <Section className="chat" delay={0.25}>chat section entire middle column</Section>
+        <ChatSection delay={0.25} />
         <IconGridSection
           items={hardcoreSkills}
           title="Hardcore Skills"
