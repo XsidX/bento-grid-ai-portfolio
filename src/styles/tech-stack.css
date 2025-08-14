@@ -2,7 +2,7 @@
 .tech-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
+  gap: 8px;
   width: 100%;
 }
 
@@ -13,11 +13,10 @@
 .tech-item {
   display: flex;
   align-items: center;
-  gap: 2px;
-  padding: 2px;
+  gap: 8px;
+  padding: 2px 8px;
   background: var(--surface-2);
-  border: 1px solid var(--border);
-  border-radius: 12px;
+  border-radius: 8px;
   font-size: 0.8rem;
   font-weight: 600;
   color: var(--text-2);
@@ -29,6 +28,15 @@
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.tech-icon-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  background: var(--surface-3);
+  border-radius: 8px;
 }
 
 /* ===== MARQUEE STYLES ===== */
