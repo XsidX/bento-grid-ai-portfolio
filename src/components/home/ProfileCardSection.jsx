@@ -52,8 +52,10 @@ export default function ProfileCardSection({ delay = 0 }) {
           </div>
           <div className="profile-info">
             <div className="profile-status">
-              <div className="status-dot"></div>
-              <span>Available To Work</span>
+              <div className="status-container">
+                <div className="status-dot"></div>
+                <span>Available To Work</span>
+              </div>
               <button className="btn btn-primary">Resume <Download size={16} /></button>
             </div>
             <h1>Sidney</h1>

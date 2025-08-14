@@ -40,9 +40,19 @@ export default function TestimonialsSection({ delay = 0 }) {
     }
   ]
 
+  // Create a duplicated array for seamless looping
+  const loopedTestimonials = [...testimonials, ...testimonials]
+
   useEffect(() => {
     const interval = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % testimonials.length)
+      setCurrentIndex((prev) => {
+        const nextIndex = prev + 1
+        // When we reach the end of the original testimonials, reset to 0
+        if (nextIndex >= testimonials.length) {
+          return 0
+        }
+        return nextIndex
+      })
     }, 5000) // Slowed down to 5 seconds
 
     return () => clearInterval(interval)
@@ -78,10 +88,10 @@ export default function TestimonialsSection({ delay = 0 }) {
             ease: [0.4, 0.0, 0.2, 1] 
           }}
         >
-          {testimonials.map((testimonial, index) => (
+          {loopedTestimonials.map((testimonial, index) => (
             <div 
               key={index} 
-              className="testimonial"
+              className={`testimonial ${index % 2 === 0 ? 'testimonial-even' : ''}`}
               ref={index === 0 ? testimonialRef : null}
             >
               <div className="testimonial-avatar">

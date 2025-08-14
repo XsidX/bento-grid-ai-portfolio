@@ -22,6 +22,12 @@
   color: var(--text-2);
 }
 
+@media (width < 768px) {
+  .tech-item {
+    padding: 8px;
+  }
+}
+
 .tech-icon {
   width: 36px;
   height: 36px;

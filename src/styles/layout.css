@@ -82,19 +82,23 @@
 @media (width < 768px) {
   .home .bento-grid {
     grid-template-areas:
-      'featuredStacks'
+      'profile'
       'stats'
+      'tech'
+      'featuredStacks'
+      'projects'
       'testimonials'
       'workflow'
-      'projects'
-      'profile'
-      'tech'
-      'askai'
       'social'
       'work';
     grid-template-columns: 1fr;
-    grid-template-rows: repeat(10, auto);
+    grid-template-rows: repeat(9, auto);
+    gap: 16px;
   }
+
+  .home .bento-grid > :nth-child(8) { display: none; }
+  .home .bento-grid > :nth-child(3) { max-height: 600px; }
+
   .chat .bento-grid {
     grid-template-areas:
       'stats'
@@ -117,6 +121,7 @@
   border: 1px solid var(--border);
   box-shadow: 0 1px 0 var(--shadow-inset) inset, 0 10px 30px var(--shadow-popover);
   display: grid;
+  gap: 16px;
 }
 
 /* Grid area assignments */
